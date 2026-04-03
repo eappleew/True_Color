@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>True Color - 세상을 더 선명하게</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="logo-area">
+          <img src="images/TrueColor.png" alt="True Color Logo" class="logo" />
+          <span class="logo-text">True Color</span>
+        </div>
+        <a href="#test-section" class="nav-btn">색약 테스트 해보기</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-content">
+          <h1>
+            웹서핑 중 겪는 색상 구별의 불편함,<br /><span
+              >클릭 한 번으로 해결하세요.</span
+            >
+          </h1>
+          <p>
+            True Color는 색약 사용자를 위해 웹페이지의 색상을 실시간으로
+            보정해주는 빠르고 가벼운 크롬 확장 프로그램입니다.
+          </p>
+          <button
+            class="install-btn"
+            onclick="window.open('https://chromewebstore.google.com/detail/true-color/jbjifljiobenahbbiecfgldmgopbhajf?utm_source=ext_app_menu', '_blank');"
+          >
+            Chrome에 추가하기 (무료)
+          </button>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/TrueColor.png"
+            alt="True Color 아이콘"
+            class="hero-logo"
+          />
+        </div>
+      </section>
+
+      <section class="features-section">
+        <h2>왜 True Color를 선택해야 할까요?</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>🎯 맞춤형 색상 필터</h3>
+            <p>
+              적록색약, 청황색약 등 사용자의 시각 특성에 맞춘 세밀한 컬러 보정
+              프로필을 제공합니다.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>⚡ 원클릭 온/오프</h3>
+            <p>
+              필요할 때만 켜고 끌 수 있는 직관적인 인터페이스로 인터넷 환경을
+              방해하지 않습니다.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>🚀 빠르고 가벼운 성능</h3>
+            <p>
+              웹페이지 로딩 속도에 영향을 주지 않도록 최적화된 알고리즘을
+              사용합니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="test-section" class="test-section">
+        <div class="test-wrapper">
+          <div class="test-header">
+            <h2>내 색각 상태가 궁금하다면?</h2>
+            <p>1분 간이 테스트를 통해 True Color가 필요한지 확인해보세요.</p>
+          </div>
+
+          <div class="container" id="home-container">
+            <h3>적록색약 간이 검사</h3>
+            <p>
+              총 10문항으로 구성되어 있습니다.<br />화면에 보이는 숫자나 사물
+              이름을 입력해 주세요.
+            </p>
+            <button id="start-btn">검사 시작하기</button>
+          </div>
+
+          <div class="container hidden" id="quiz-container">
+            <h3 id="test-title">🔴🟢 검사 진행 중</h3>
+            <div id="progress"></div>
+            <div class="plate-image">
+              <img id="test-img" src="" alt="색약 검사 이미지" />
+            </div>
+            <p>
+              화면에 보이는 <strong>숫자나 사물 이름</strong>을 입력하세요.<br /><span
+                style="font-size: 0.8rem; color: #888"
+                >(아무것도 안 보이면 '없음' 입력)</span
+              >
+            </p>
+            <input type="text" id="answer-input" placeholder="정답 입력" />
+            <button id="next-btn">정답 확인</button>
+          </div>
+
+          <div class="container hidden" id="result-container">
+            <h3>검사 결과</h3>
+            <div id="result-text"></div>
+            <button class="retry-btn" onclick="location.reload()">
+              처음으로 돌아가기
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>hi</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
