@@ -52,6 +52,7 @@ function loadQuestion() {
   }
 }
 
+// 이 함수가 수정되었습니다.
 function checkAnswer() {
   const userAnswer = inputElement.value.trim();
 
@@ -60,7 +61,11 @@ function checkAnswer() {
     return;
   }
 
-  if (userAnswer !== testData[currentStep].ans) {
+  // 사용자의 입력값과 데이터의 정답에서 '모든 공백'을 지우고 비교합니다.
+  const processedUserAnswer = userAnswer.replace(/\s+/g, "");
+  const processedCorrectAnswer = testData[currentStep].ans.replace(/\s+/g, "");
+
+  if (processedUserAnswer !== processedCorrectAnswer) {
     wrongCount++;
   }
 
